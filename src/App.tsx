@@ -3,6 +3,7 @@ import {
   CheckCircle, Star, ShoppingCart, ChevronDown, ChevronUp, Award, Clock, ShieldCheck, 
   BookOpen, Heart, Sparkles, MessageCircle, ArrowRight, X, Play, Headphones, HelpCircle, User, MapPin, ExternalLink
 } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 
 const AFFILIATE_URL = 'https://63705x0-brhc0pwflhu6ippger.hop.clickbank.net/?cbpage=7';
 
@@ -995,6 +996,9 @@ export default function App() {
           </button>
         </div>
       )}
+      
+      {/* Vercel Web Analytics */}
+      <Analytics />
     </div>
   );
 }
